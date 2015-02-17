@@ -16,3 +16,15 @@ This section contains the steps required to create the VMs for an OSS or OST.
 11. Press the **Next** button
 12. Select an appropriate size for the new virtual hard drive (similar to the selection of the size of memory for the VM, the size of the virtual hard drive will depend on the environment in which the VM is deployed)
 13. Press the **Create** button
+
+Once the VM has been created, execute the following steps in order to prepare the VM for installing the CentOS operating system. These steps, such as enabling internet access and selecting installation media, are required to ensure that this operating system can install properly.
+
+1. Right click on the newly created VM and select the **Settings...** option
+2. Select **Network** from the settings categories in the left column
+3. With **Adapter 1** selected (this is selected by default), change the **Attach to** option to **Bridged Adapter** (this option bypasses the network stack of the host machine and directly interfaces with the VM, providing the VM with direct internet access)
+4. Select **Storage** from the settings categories in the left column
+5. Select **Controller: IDE** from the **Storage Tree**
+6. Press the **Create CD/DVD Device** button to the right of the **Controller: IDE** heading (highlighted in the black square at the top-right of Figure 1)
+7. Press the **Choose Disk** button
+8. Select the CentOS ISO image to boot from (in this case, called `CentOS-6.6-x86_64-bin-DVD1.iso`)
+9. Press the **OK** button
