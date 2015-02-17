@@ -3,3 +3,16 @@ This section documents the steps taken to install the Lustre distributed file sy
 ## Creating OSSs & OSTs
 This section contains the steps required to create the VMs for an OSS or OST.
 ### Create a new virtual machine image
+1. Press the **New** button at the top left of VirtualBox 
+2. Select a name for the VM and set the **Type** of the VM to Linux and **Version** to Red Hat (64 bit) 
+3. Press the **Next** button
+4. Set the memory size to an appropriate size (this amount will change, depending on the environment in which the VM will be deployed)
+5. Press the **Next** button
+6. Create a virtual hard drive by selecting the **Create a virtual hard drive now**
+7. Press the **Create** button
+8. Select **VMDK (Virtual Machine Disk)**
+9. Press the **Next** button
+10. Select **Fixed Size**
+11. Press the **Next** button
+12. Select an appropriate size for the new virtual hard drive (similar to the selection of the size of memory for the VM, the size of the virtual hard drive will depend on the environment in which the VM is deployed)
+13. Press the **Create** button
