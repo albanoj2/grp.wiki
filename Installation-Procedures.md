@@ -1,9 +1,9 @@
 # Introduction
 This section documents the steps taken to install the Lustre distributed file system on both the client and server virtual machines (VMs) used in the Lustre cluster used for the research conducted throughout the Spring 2015 semester. Section 1 contains the steps taken to create the VMs used as the Object Storage Severs (OSSs) and Object Storage Targets (OSTs); section 2 contains the steps taken to create the VMs used as the Metadata Servers (MDSs) and Metadata Targets (MDTs); section 3 contains the steps taken to create the VMs used as the Management Servers (MGSs) and Management Targets (MGTs). Finally, section 4 contains the steps taken to create the client VMs used to access the Lustre cluster. 
 
-## Creating OSSs & OSTs
+# Creating OSSs & OSTs
 This section contains the steps required to create the VMs for an OSS or OST.
-### Create a new virtual machine image
+## Create a new virtual machine image
 1. Press the **New** button at the top left of VirtualBox 
 2. Select a name for the VM and set the **Type** of the VM to Linux and **Version** to Red Hat (64 bit) 
 3. Press the **Next** button
