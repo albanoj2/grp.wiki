@@ -28,7 +28,9 @@ In order for a Lustre server to operate correctly, the following packages must b
     sg3_utils-1.28-6.el6.x86_64.rpm
     tcl-8.5.7-6.el6.x86_64.rpm
 
-This list includes all core Lustre server packages, as well as the dependencies required by each of these core packages. The core Lustre server packages can be found at the following repositories:
+This list includes all core Lustre server packages, as well as the dependencies required by each of these core packages. The core Lustre server packages can be found at the following repositories
+
 * [Lustre server packages](https://downloads.hpdd.intel.com/public/lustre/latest-feature-release/el6/server/RPMS/x86_64/)
 * [E2fsprogs packages](https://downloads.hpdd.intel.com/public/e2fsprogs/1.42.12.wc1/el6/RPMS/x86_64/)
+
 The remaining packages (dependency packages) can be found through [RPM Bone](rpm.pbone.net) and [RPM Find](http://rpmfind.net/).
