@@ -2,32 +2,33 @@
 This section documents the steps taken to install the Lustre distributed file system on both the client and server virtual machines (VMs) used in the Lustre cluster used for the research conducted throughout the Spring 2015 semester. Section 1 contains the steps taken to create the VMs used as the Object Storage Severs (OSSs) and Object Storage Targets (OSTs); section 2 contains the steps taken to create the VMs used as the Metadata Servers (MDSs) and Metadata Targets (MDTs); section 3 contains the steps taken to create the VMs used as the Management Servers (MGSs) and Management Targets (MGTs). Finally, section 4 contains the steps taken to create the client VMs used to access the Lustre cluster. 
 
 # Creating OSSs & OSTs
-This section contains the steps required to create the VMs for an OSS or OST.
-## Create a new virtual machine image
-1. Press the **New** button at the top left of VirtualBox 
-2. Select a name for the VM and set the **Type** of the VM to Linux and **Version** to Red Hat (64 bit) 
-3. Press the **Next** button
-4. Set the memory size to an appropriate size (this amount will change, depending on the environment in which the VM will be deployed)
-5. Press the **Next** button
-6. Create a virtual hard drive by selecting the **Create a virtual hard drive now**
-7. Press the **Create** button
-8. Select **VMDK (Virtual Machine Disk)**
-9. Press the **Next** button
-10. Select **Fixed Size**
-11. Press the **Next** button
-12. Select an appropriate size for the new virtual hard drive (similar to the selection of the size of memory for the VM, the size of the virtual hard drive will depend on the environment in which the VM is deployed)
-13. Press the **Create** button
 
-Once the VM has been created, execute the following steps in order to prepare the VM for installing the CentOS operating system. These steps, such as enabling internet access and selecting installation media, are required to ensure that this operating system can install properly.
+## Installing Packages
+In order for a Lustre server to operate correctly, the following packages must be installed:
 
-<img src="https://cloud.githubusercontent.com/assets/4461116/6230616/125f213c-b68f-11e4-8363-a7489b85c3b5.png" align="right" />
+    kernel-2.6.32-431.20.3.el6_lustre.x86_64.rpm
+    kernel-firmware-2.6.32-431.20.3.el6_lustre.x86_64.rpm
+    lustre-2.6.0-2.6.32_431.20.3.el6_lustre.x86_64.x86_64.rpm
+    lustre-iokit-2.6.0-2.6.32_431.20.3.el6_lustre.x86_64.x86_64.rpm
+    lustre-modules-2.6.0-2.6.32_431.20.3.el6_lustre.x86_64.x86_64.rpm
+    lustre-osd-ldiskfs-2.6.0-2.6.32_431.20.3.el6_lustre.x86_64.x86_64.rpm
+    lustre-tests-2.6.0-2.6.32_431.20.3.el6_lustre.x86_64.x86_64.rpm
+    libcom_err-1.42.12.wc1-7.el6.x86_64.rpm
+    libss-1.42.12.wc1-7.el6.x86_64.rpm
+    e2fsprogs-1.42.12.wc1-7.el6.x86_64.rpm
+    e2fsprogs-libs-1.42.12.wc1-7.el6.x86_64.rpm
+    compat-openmpi-1.4.3-1.2.el6.x86_64.rpm
+    environment-modules-3.2.10-1.el6_5.x86_64.rpm
+    libesmtp-1.0.4-15.el6.x86_64.rpm
+    libgfortran-4.4.7-11.el6.x86_64.rpm
+    libgssglue-0.1-11.el6.x86_64.rpm
+    libibverbs-1.1.8-3.el6.x86_64.rpm
+    librdmacm-1.0.18.1-1.el6.x86_64.rpm
+    plpa-libs-1.3.2-2.1.el6.x86_64.rpm
+    sg3_utils-1.28-6.el6.x86_64.rpm
+    tcl-8.5.7-6.el6.x86_64.rpm
 
-1. Right click on the newly created VM and select the **Settings...** option
-2. Select **Network** from the settings categories in the left column
-3. With **Adapter 1** selected (this is selected by default), change the **Attach to** option to **Bridged Adapter** (this option bypasses the network stack of the host machine and directly interfaces with the VM, providing the VM with direct internet access)
-4. Select **Storage** from the settings categories in the left column
-5. Select **Controller: IDE** from the **Storage Tree**
-6. Press the **Create CD/DVD Device** button to the right of the **Controller: IDE** heading (highlighted in the black square in the image to the right)
-7. Press the **Choose Disk** button
-8. Select the CentOS ISO image to boot from (in this case, called `CentOS-6.6-x86_64-bin-DVD1.iso`)
-9. Press the **OK** button
+This list includes all core Lustre server packages, as well as the dependencies required by each of these core packages. The core Lustre server packages can be found at the following repositories:
+* [Lustre server packages](https://downloads.hpdd.intel.com/public/lustre/latest-feature-release/el6/server/RPMS/x86_64/)
+* [E2fsprogs packages](https://downloads.hpdd.intel.com/public/e2fsprogs/1.42.12.wc1/el6/RPMS/x86_64/)
+The remaining packages (dependency packages) can be found through [RPM Bone](rpm.pbone.net) and [RPM Find](http://rpmfind.net/).
