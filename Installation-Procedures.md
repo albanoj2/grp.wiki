@@ -7,7 +7,6 @@ This section documents the steps taken to install the Lustre distributed file sy
 In order for a Lustre server to operate correctly, the following packages must be installed:
 
 * [`kernel-2.6.32-431.20.3.el6_lustre.x86_64.rpm`](https://github.com/albanoj2/grp/raw/master/lustre-packages/server/kernel-2.6.32-431.20.3.el6_lustre.x86_64.rpm)
-* [`kernel-firmware-2.6.32-431.20.3.el6_lustre.x86_64.rpm`](https://github.com/albanoj2/grp/raw/master/lustre-packages/server/kernel-firmware-2.6.32-431.20.3.el6_lustre.x86_64.rpm)
 * [`lustre-2.6.0-2.6.32_431.20.3.el6_lustre.x86_64.x86_64.rpm`](https://github.com/albanoj2/grp/raw/master/lustre-packages/server/lustre-2.6.0-2.6.32_431.20.3.el6_lustre.x86_64.x86_64.rpm)
 * [`lustre-iokit-2.6.0-2.6.32_431.20.3.el6_lustre.x86_64.x86_64.rpm`](https://github.com/albanoj2/grp/raw/master/lustre-packages/server/lustre-iokit-2.6.0-2.6.32_431.20.3.el6_lustre.x86_64.x86_64.rpm)
 * [`lustre-modules-2.6.0-2.6.32_431.20.3.el6_lustre.x86_64.x86_64.rpm`](https://github.com/albanoj2/grp/raw/master/lustre-packages/server/lustre-modules-2.6.0-2.6.32_431.20.3.el6_lustre.x86_64.x86_64.rpm)
